@@ -7,18 +7,17 @@ The website and brand kit for Northlane Studio: websites, web apps and automatio
 - Welcome email sequence: [`brand/email-sequence.md`](brand/email-sequence.md)
 - How it all works, in plain English: [`HOW-IT-WORKS.md`](HOW-IT-WORKS.md)
 
-## Put it live for free (Vercel), about 5 minutes
-1. Sign up at vercel.com and choose **Continue with GitHub**.
-2. Click **Add New → Project** and import `lonesoull/northlane-studio`.
-3. Framework preset: **Other**. Leave every other setting as it is and click **Deploy**.
-4. Your site goes live at `northlane-studio.vercel.app`, or a similar address. Each push to GitHub updates it automatically.
+## Hosting: Netlify (free, commercial use allowed)
+1. Sign up at netlify.com with GitHub.
+2. Choose **Add new project → Import an existing project → GitHub → Northlane-Studio**.
+3. Leave the build command and publish directory empty, then click **Deploy**.
+4. Go to **Site configuration → Change site name** and set it to `northlane-studio`, giving `northlane-studio.netlify.app`.
+Each push to GitHub redeploys the site automatically.
 
-If Vercel gives you a different address, find and replace `northlane-studio.vercel.app` in every file.
-
-## Make the contact form work (free)
-1. Sign up at formspree.io and create a form. Use an email address you check daily.
-2. Copy the form ID: the part after `/f/` in the address they give you.
-3. In `contact.html`, replace `YOUR_FORM_ID` with that ID.
+## Contact form (Netlify Forms, free)
+The form in `contact.html` uses Netlify Forms, so there's nothing to install.
+1. In Netlify, open **Forms** and click **Enable form detection**, then redeploy once (Deploys → Trigger deploy).
+2. Submissions appear under **Forms → contact**. To get emails, go to **Forms → Form notifications → Add notification → Email notification**.
 
 ## Things you still need to fill in
 - `[Your name]` placeholders in `brand/email-sequence.md`

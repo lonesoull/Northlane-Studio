@@ -29,9 +29,10 @@
 <div><p class="eyebrow">Contact</p><h1>Start a project</h1>
 <p class="lead" style="margin-top:18px">A few lines is enough. You'll get a written plan, a fixed price and a timeline within 24 hours, free and with no obligation.</p>
 <ul class="muted" style="margin-top:24px;padding-left:1.1em"><li>Replies within 24 hours, Monday to Saturday</li><li>Calls available in UK, Australian, US and Indian hours</li><li>Your details are only used to reply to you</li></ul></div>
-<!-- Form handled by Formspree: replace YOUR_FORM_ID (see README) -->
-<form action="https://formspree.io/f/YOUR_FORM_ID" method="POST" class="card">
-<input type="hidden" name="_next" value="https://northlane-studio.vercel.app/thanks.html">
+<!-- Netlify Forms: submissions appear in Netlify > Forms (and can be emailed to you) -->
+<form name="contact" method="POST" action="/thanks.html" data-netlify="true" netlify-honeypot="bot-field" class="card">
+<input type="hidden" name="form-name" value="contact">
+<p hidden><label>Leave this empty <input name="bot-field"></label></p>
 <div><label for="name">Your name</label><input id="name" name="name" required autocomplete="name"></div>
 <div><label for="email">Email</label><input id="email" name="email" type="email" required autocomplete="email"></div>
 <div><label for="country">Country</label><select id="country" name="country"><option>United States</option><option>United Kingdom</option><option>Australia</option><option>India</option><option>Other</option></select></div>
