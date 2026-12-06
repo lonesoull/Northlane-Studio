@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://northlane-studio.vercel.app/sitemap.xml
+Sitemap: https://northlanestudio.netlify.app/sitemap.xml

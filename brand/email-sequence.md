@@ -18,7 +18,7 @@ Here's what happens next:
 2. If anything is unclear, I'll ask one or two quick questions first. No long forms.
 3. There's no obligation. If the plan isn't right for you, that's completely fine.
 
-While you wait, this guide answers the question most people have: [How much does a small business website cost?](https://northlane-studio.vercel.app/blog/small-business-website-cost.html)
+While you wait, this guide answers the question most people have: [How much does a small business website cost?](https://northlanestudio.netlify.app/blog/small-business-website-cost.html)
 
 Talk soon,
 [Your name]
@@ -33,7 +33,7 @@ Hi [First name],
 
 Before anyone spends money on ads or a redesign, I run through a quick checklist. Is the headline specific? Is there one clear action? Does it load fast on a phone?
 
-Here's the full list, free: [Landing page checklist](https://northlane-studio.vercel.app/blog/landing-page-checklist.html)
+Here's the full list, free: [Landing page checklist](https://northlanestudio.netlify.app/blog/landing-page-checklist.html)
 
 Run it against your current site. If you'd like, reply with your URL and I'll tell you the three changes I'd make first, at no cost.
 
@@ -48,7 +48,7 @@ Hi [First name],
 
 Most small businesses I speak to lose a few hours every week to the same tasks: chasing invoices, copying form entries into spreadsheets, sending reminders.
 
-I wrote up the seven that are usually quickest to automate: [7 tasks to automate this month](https://northlane-studio.vercel.app/blog/tasks-small-business-can-automate.html)
+I wrote up the seven that are usually quickest to automate: [7 tasks to automate this month](https://northlanestudio.netlify.app/blog/tasks-small-business-can-automate.html)
 
 Which one costs you the most time? Reply with one word. I read every reply.
 
