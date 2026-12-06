@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Start a Project | Northlane Studio</title>
+<meta name="description" content="Tell Northlane Studio about your project and get a free plan, a fixed quote and a timeline within 24 hours.">
+<link rel="canonical" href="https://northlane-studio.vercel.app/contact.html">
+<meta property="og:title" content="Contact | Start a Project | Northlane Studio">
+<meta property="og:description" content="Tell Northlane Studio about your project and get a free plan, a fixed quote and a timeline within 24 hours.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://northlane-studio.vercel.app/contact.html">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <nav class="wrap nav" aria-label="Main">
+    <a class="brand" href="index.html"><img src="assets/logo.svg" alt="" width="34" height="34">Northlane Studio</a>
+    <button class="menu-btn" aria-expanded="false" aria-label="Open menu">Menu</button>
+    <ul><li><a href="index.html">Home</a></li><li><a href="services.html">Services</a></li><li><a href="work.html">Work</a></li><li><a href="blog/index.html">Blog</a></li><li><a href="about.html">About</a></li><li><a class="btn btn-primary" href="contact.html">Start a project</a></li></ul>
+  </nav>
+</header>
+<main>
+<section class="hero"><div class="wrap grid g2" style="align-items:start">
+<div><p class="eyebrow">Contact</p><h1>Start a project</h1>
+<p class="lead" style="margin-top:18px">A few lines is enough. You'll get a written plan, a fixed price and a timeline within 24 hours, free and with no obligation.</p>
+<ul class="muted" style="margin-top:24px;padding-left:1.1em"><li>Replies within 24 hours, Monday to Saturday</li><li>Calls available in UK, Australian, US and Indian hours</li><li>Your details are only used to reply to you</li></ul></div>
+<!-- Form handled by Formspree: replace YOUR_FORM_ID (see README) -->
+<form action="https://formspree.io/f/YOUR_FORM_ID" method="POST" class="card">
+<input type="hidden" name="_next" value="https://northlane-studio.vercel.app/thanks.html">
+<div><label for="name">Your name</label><input id="name" name="name" required autocomplete="name"></div>
+<div><label for="email">Email</label><input id="email" name="email" type="email" required autocomplete="email"></div>
+<div><label for="country">Country</label><select id="country" name="country"><option>United States</option><option>United Kingdom</option><option>Australia</option><option>India</option><option>Other</option></select></div>
+<div><label for="type">What do you need?</label><select id="type" name="project_type"><option>Landing page</option><option>Business website</option><option>Web app / MVP</option><option>Automation</option><option>Dashboard &amp; reporting</option><option>Content &amp; SEO</option><option>Not sure yet</option></select></div>
+<div><label for="budget">Budget</label><select id="budget" name="budget"><option>Under $250 / ₹20k</option><option>$250–$1,000 / ₹20k–80k</option><option>$1,000–$3,000 / ₹80k–2.5L</option><option>$3,000+ / ₹2.5L+</option></select></div>
+<div><label for="msg">Tell us about the project</label><textarea id="msg" name="message" rows="5" required placeholder="What does your business do, and what should this project achieve?"></textarea></div>
+<button class="btn btn-primary" type="submit">Send &amp; get my free plan</button>
+</form></div></section>
+</main>
+<footer class="site-footer">
+  <div class="wrap cols">
+    <div>
+      <a class="brand" href="index.html"><img src="assets/logo.svg" alt="" width="28" height="28">Northlane Studio</a>
+      <p style="margin-top:10px;max-width:26em">Websites, apps and automation that ship. Based in India, working with clients in the US, UK, Australia and India.</p>
+    </div>
+    <ul><li><a href="services.html">Services</a></li><li><a href="work.html">Work</a></li><li><a href="blog/index.html">Blog</a></li></ul>
+    <ul><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li><li>&copy; <span id="year">2026</span> Northlane Studio</li></ul>
+  </div>
+</footer>
+<script src="js/main.js" defer></script>
+</body>
+</html>

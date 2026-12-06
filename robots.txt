@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://northlane-studio.vercel.app/sitemap.xml
